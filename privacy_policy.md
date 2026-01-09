@@ -19,4 +19,4 @@ Tamil CalendarMate is an offline calendar application.
 
 ## Contact
 If you have questions, contact:
-📧 orcateksolution@gmail.com
+📧 orcateksolutions@gmail.com
